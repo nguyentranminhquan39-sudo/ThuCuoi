@@ -73,6 +73,12 @@ public class ThuCuoi extends JavaPlugin implements Listener {
         h.setAI(false);
         h.setGravity(false);
         h.setCollidable(false);
+                org.bukkit.scoreboard.Scoreboard board = getServer().getScoreboardManager().getMainScoreboard();
+        org.bukkit.scoreboard.Team team = board.getTeam("thucuoi");
+        if (team == null) team = board.registerNewTeam("thucuoi");
+        team.setOption(org.bukkit.scoreboard.Team.Option.COLLISION_RULE,
+                org.bukkit.scoreboard.Team.OptionStatus.NEVER);
+        team.addEntity(h);
         mini.put(p.getUniqueId(), h);
     }
 
