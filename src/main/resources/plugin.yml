@@ -1,0 +1,8 @@
+name: ThuCuoi
+version: '1.0'
+main: vn.thucuoi.ThuCuoi
+api-version: '1.21.11'
+commands:
+  pet:
+    description: Thu cuoi
+    usage: /pet <goi|cuoi|cat>
